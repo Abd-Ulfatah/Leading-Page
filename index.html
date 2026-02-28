@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        header {
+            background: #4f46e5;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 10%;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 20px;
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(to right, #4f46e5, #6366f1);
+            color: white;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .btn {
+            background: white;
+            color: #4f46e5;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .features {
+            padding: 60px 10%;
+            display: flex;
+            gap: 20px;
+            text-align: center;
+        }
+
+        .feature-box {
+            flex: 1;
+            padding: 20px;
+            border-radius: 10px;
+            background: #f3f4f6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div><strong>MyBrand</strong></div>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Build Your Future Today</h1>
+        <p>Learn modern web development and start your career.</p>
+        <a href="#" class="btn">Get Started</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <h3>Fast Learning</h3>
+            <p>Practical courses with real projects.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Expert Mentors</h3>
+            <p>Learn from industry professionals.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Certification</h3>
+            <p>Get certified and boost your CV.</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 MyBrand. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
